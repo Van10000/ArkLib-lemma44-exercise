@@ -7,7 +7,6 @@ import ArkLib.Data.CodingTheory.ReedSolomon
 import ArkLib.Data.CodingTheory.InterleavedCode.Defs
 import ArkLib.Data.CodingTheory.InterleavedCode.ProximityToRS.ClosePoints
 import Mathlib.Probability.Distributions.Uniform
-import ArkLib.Data.CodingTheory.InterleavedCode.ProximityToRS.Lemma45.Assemble
 import Mathlib.Tactic
 
 noncomputable section
@@ -33,8 +32,6 @@ lemma probOfBadPts {deg : ℕ} {α : ι ↪ F} {e : ℕ} {U : Matrix κ ι F} [N
   (PMF.uniformOfFintype (Matrix.rowSpan U)).toOuterMeasure
     { w | distFromCode (n := ι) (R := F) w (ReedSolomon.code α deg) ≤ e }
   ≤ (Fintype.card ι - deg + 1)/(Fintype.card F) := by
-  -- Delegate to the assembly lemma combining direction existence, line counting, and averaging
-  simpa using
-    (ProximityToRS.probOfBadPts_assemble (deg := deg) (α := α) (e := e) (U := U) he hU)
+  sorry
 
 end ProximityToRS
