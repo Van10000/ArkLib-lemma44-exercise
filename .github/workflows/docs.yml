@@ -22,7 +22,7 @@ jobs:
 
       - name: Build the project
         id: build-lean
-        uses: leanprover/lean-action@v1.3.0
+        uses: leanprover/lean-action@v1.4.0
         with:
           # Do not run linter for now, too many errors
           lint: false
